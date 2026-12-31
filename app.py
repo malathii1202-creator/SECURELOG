@@ -17,7 +17,7 @@ st.write("Monitor security events and identify suspicious login activity.")
 # Load security logs
 @st.cache_data
 def load_logs():
-    return pd.read_csv("data/sample_logs.csv")
+    return pd.read_csv("sample_logs.csv")
 
 df = load_logs()
 
