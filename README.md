@@ -1,58 +1,50 @@
-# SECURELOG 🔐
+SECURELOG 🔐
 
-## Security Log Analyzer & Threat Detection Dashboard
+Security Log Analyzer & Threat Detection Dashboard
 
-SECURELOG is a cybersecurity project developed using Python,
-Pandas and Streamlit.
+SECURELOG is a cybersecurity project developed using Python, Pandas and Streamlit. It helps monitor login events, analyze security logs and identify suspicious login activities.
 
-It helps monitor security events and identify suspicious
-login activity from security log files.
+Features
 
-## Features
+- Total login event statistics.
+- Successful and failed login monitoring.
+- IP address filtering.
+- Username filtering.
+- Login activity visualization.
+- Repeated failed-login detection.
+- Threat severity classification.
 
-- Total login event monitoring
-- Successful and failed login statistics
-- IP address filtering
-- Username filtering
-- Login activity visualization
-- Repeated failed login detection
-- Threat severity classification
-
-## Technologies Used
+Technologies Used
 
 - Python
-- Streamlit
 - Pandas
+- Streamlit
 - CSV
 
-## Project Structure
+Project Structure
 
-securelog/
+SECURELOG/
+│
 ├── app.py
+├── sample_logs.csv
 ├── requirements.txt
-├── README.md
-├── .gitignore
-└── data/
-    └── sample_logs.csv
+└── README.md
 
-## How to Run
+How to Run Locally
 
-1. Install the required libraries:
+1. Clone this repository.
+2. Install the required dependencies:
 
-   pip install -r requirements.txt
+pip install -r requirements.txt
 
-2. Start the application:
+3. Run the application:
 
-   streamlit run app.py
+streamlit run app.py
 
-3. Open the local URL displayed in the terminal.
+Live Application
 
-## Project Purpose
+https://securelog-dashboard.streamlit.app/
 
-To demonstrate security log monitoring and basic
-suspicious login activity detection.
+Project Purpose
 
-## Author
-
-M. Srimalathi
-Cybersecurity Student
+The main objective of SECURELOG is to demonstrate basic security log analysis and identify potentially suspicious login patterns through a simple interactive dashboard.
